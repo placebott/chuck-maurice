@@ -2,6 +2,7 @@ import { partage, partieLancee, partieTerminee } from './analytics';
 import Phaser from 'phaser';
 import '@fontsource/press-start-2p/latin-400.css';
 import './styles/main.css';
+import { inject } from '@vercel/analytics';
 
 import { monterReseaux } from './partage';
 import { goHub, unlockAudioOnGesture } from './hub';
@@ -13,6 +14,9 @@ import { Sfx } from './audio/sfx';
 import { awardMedals, type RoundSummary } from './game/systems/medals';
 import { loadSave, writeSave } from './storage/save';
 import { UI, type ResultView } from './ui/ui';
+
+// Initialize Vercel Web Analytics
+inject();
 
 type Phase = 'loading' | 'title' | 'intro' | 'play' | 'lock' | 'result';
 
