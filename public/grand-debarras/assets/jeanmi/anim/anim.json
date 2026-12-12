@@ -1,96 +1,96 @@
 {
   "ricanement": {
     "file": "anim/ricanement.webp",
-    "ms": 1254,
-    "frames": 19,
+    "ms": 1260,
+    "frames": 30,
     "loop": false,
     "w": 524,
     "h": 400
   },
   "regard-nerveux": {
     "file": "anim/regard-nerveux.webp",
-    "ms": 1495,
-    "frames": 23,
+    "ms": 1512,
+    "frames": 36,
     "loop": false,
     "w": 524,
     "h": 400
   },
   "tension": {
     "file": "anim/tension.webp",
-    "ms": 1206,
-    "frames": 18,
+    "ms": 1218,
+    "frames": 29,
     "loop": false,
     "w": 524,
     "h": 400
   },
   "desespoir": {
     "file": "anim/desespoir.webp",
-    "ms": 1914,
-    "frames": 29,
+    "ms": 1932,
+    "frames": 46,
     "loop": false,
     "w": 524,
     "h": 400
   },
   "rage": {
     "file": "anim/rage.webp",
-    "ms": 832,
-    "frames": 13,
+    "ms": 840,
+    "frames": 20,
     "loop": false,
     "w": 524,
     "h": 400
   },
   "attente-calme": {
     "file": "anim/attente-calme.webp",
-    "ms": 4158,
-    "frames": 33,
+    "ms": 4200,
+    "frames": 100,
     "loop": true,
     "w": 524,
     "h": 400
   },
   "attente-inquiet": {
     "file": "anim/attente-inquiet.webp",
-    "ms": 4158,
-    "frames": 33,
+    "ms": 4200,
+    "frames": 100,
     "loop": true,
     "w": 524,
     "h": 400
   },
   "attente-agace": {
     "file": "anim/attente-agace.webp",
-    "ms": 4158,
-    "frames": 33,
+    "ms": 4200,
+    "frames": 100,
     "loop": true,
     "w": 524,
     "h": 400
   },
   "attente-furieux": {
     "file": "anim/attente-furieux.webp",
-    "ms": 4158,
-    "frames": 33,
+    "ms": 4200,
+    "frames": 100,
     "loop": true,
     "w": 524,
     "h": 400
   },
   "attente-aneanti": {
     "file": "anim/attente-aneanti.webp",
-    "ms": 4158,
-    "frames": 33,
+    "ms": 4200,
+    "frames": 100,
     "loop": true,
     "w": 524,
     "h": 400
   },
   "blackout-complete": {
     "file": "anim/blackout-complete.webp",
-    "ms": 1088,
-    "frames": 16,
+    "ms": 1092,
+    "frames": 26,
     "loop": false,
     "w": 640,
     "h": 427
   },
   "blackout-courte": {
     "file": "anim/blackout-courte.webp",
-    "ms": 680,
-    "frames": 10,
+    "ms": 688,
+    "frames": 16,
     "loop": false,
     "w": 640,
     "h": 427
